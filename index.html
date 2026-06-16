@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zahwa Personal Page</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #fff7fb;
+    color: #4b3f3f;
+}
+
+/* ===== NAVBAR ===== */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.95);
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    z-index: 1000;
+}
+
+nav h2 {
+    color: #ff5ca8;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #5aaee8;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff5ca8;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #ffd9ec,
+        #cfeeff
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+}
+
+.hero-card {
+    background: white;
+    padding: 45px;
+    border-radius: 35px;
+    text-align: center;
+    max-width: 800px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.hero img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #ffc4e0;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #ff5ca8;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+/* ===== BUTTON ===== */
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(
+        135deg,
+        #ff7cb9,
+        #6bcaff
+    );
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* ===== SECTION ===== */
+
+section {
+    padding: 80px 10%;
+}
+
+.title {
+    font-size: 32px;
+    color: #ff5ca8;
+    margin-bottom: 25px;
+}
+
+/* ===== ABOUT ===== */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* ===== BOX ===== */
+
+.box {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.info div {
+    background: #fff1f8;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+/* ===== BADGE ===== */
+
+.badge {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin: 6px;
+    font-weight: bold;
+}
+
+.pink {
+    background: #ffe3f1;
+    color: #ff4fa3;
+}
+
+.blue {
+    background: #e2f4ff;
+    color: #3d96dd;
+}
+
+/* ===== GRID ===== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px,1fr)
+    );
+    gap: 20px;
+}
+
+/* ===== CARD ===== */
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #5aaee8;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: linear-gradient(
+        135deg,
+        #ffb8dc,
+        #b8e6ff
+    );
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Zahwa Salsabila Jhovita Ahmad✨</h2>
+<div>
+<a href="#about">About</a>
+<a href="#interests">Interests</a>
+<a href="#dreams">Dreams</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+<div class="hero-card">
+<img src="zahwa.png" alt="Zahwa">
+<h1>Hi, I'm Zahwa 💗</h1>
+<p>🎓 IT Student at Telkom University</p>
+<p>📊 IT Risk Management Enthusiast</p>
+<p>🎵 Music Lover • 🍫 Chocolate Person • 🍜 Food Hunter</p>
+<a class="btn" href="https://github.com/salsasahi" target="_blank">Visit My GitHub</a>
+</div>
+</div>
+
+<section id="about">
+<h2 class="title">👋 About Me</h2>
+<div class="about">
+<img src="zahwa.png" alt="Zahwa">
+<div class="box">
+<p>
+Halo! Saya Zahwa, mahasiswa Teknologi Informasi Telkom University.
+Saya memiliki minat pada bidang IT Risk Management dan tertarik untuk
+mempelajari bagaimana risiko teknologi dapat diidentifikasi,
+dianalisis, dan dikelola dengan baik.
+</p>
+<br>
+<p>
+Di luar dunia akademik, saya suka mendengarkan musik, bernyanyi,
+hunting makanan, dan mencoba tempat makan baru. Saya juga memiliki
+impian untuk membuka toko makanan yang lucu, estetik, dan cocok
+untuk Gen Z.
+</p>
+
+<div class="info">
+<div><b>Nama:</b> Zahwa Ahmad</div>
+<div><b>NIM:</b> 103032300042</div>
+<div><b>Universitas:</b> Telkom University</div>
+<div><b>Favorite:</b> Chocolate 🍫</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="interests">
+<h2 class="title">💖 My Interests</h2>
+<div class="box">
+<span class="badge pink">📊 IT Risk Management</span>
+<span class="badge blue">🎵 Music</span>
+<span class="badge pink">🎤 Singing</span>
+<span class="badge blue">🍫 Chocolate</span>
+<span class="badge pink">🍜 Food Hunting</span>
+<span class="badge blue">🧁 Creative Business</span>
+</div>
+</section>
+
+<section id="dreams">
+<h2 class="title">✨ Things I Love & My Dreams</h2>
+<div class="grid">
+<div class="card">
+<h3>📊 IT Risk Management</h3>
+<p>Belajar bagaimana organisasi dapat mengelola risiko teknologi dan menjaga keamanan informasi.</p>
+</div>
+<div class="card">
+<h3>🎵 Music & Singing</h3>
+<p>Musik dan bernyanyi menjadi cara saya untuk menghilangkan stres dan menikmati waktu luang.</p>
+</div>
+<div class="card">
+<h3>🍜 Food Hunting</h3>
+<p>Suka mencoba makanan baru dan mencari tempat makan yang unik dan estetik.</p>
+</div>
+<div class="card">
+<h3>🧁 Future Dream</h3>
+<p>Suatu hari nanti saya ingin memiliki toko makanan lucu, estetik, dan kekinian yang disukai Gen Z.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">🔗 Contact</h2>
+<div class="box">
+<p>Email: zahwaahmad5@gmail.com</p>
+<p>GitHub: <a href="https://github.com/salsasahi" target="_blank">github.com/salsasahi</a></p>
+</div>
+</section>
+
+<footer>
+🍫 Managing Risk, Enjoying Music, and Chasing Dreams One Sweet Step at a Time ✨
+</footer>
+
+</body>
+</html>
